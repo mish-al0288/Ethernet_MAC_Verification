@@ -1,0 +1,15 @@
+# Vivado generated folders
+*.cache/
+*.runs/
+*.hw/
+*.gen/
+.Xil/
+*.sim/
+
+# Vivado logs
+*.jou
+*.log
+*.str
+
+# Temporary files
+*.pb
